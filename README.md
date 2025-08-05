@@ -1,0 +1,1 @@
+# strazny-andel
